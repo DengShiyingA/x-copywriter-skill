@@ -13,20 +13,18 @@ User intent:
 Good output shape:
 
 ```text
-很多独立开发者用 AI 编程工具的方式错了。
+很多独立开发者一上来就让 AI “帮我写个功能”。
 
-不是让它“帮我写个功能”。
-而是让它先把问题拆成：
+我现在先让它回答三件事：
 
 1. 哪些文件会被影响
 2. 哪些状态会被打破
 3. 哪些测试能证明没坏
 
-AI 真正省时间的地方，不是多打几行代码。
-是少走三次错路。
+这三件想清楚了，再让它动手。
 
 Notes:
-- Hook logic: 第一句直接挑战默认用法，独立开发者会下意识对号入座。
+- Hook logic: 第一句点出最常见的默认用法，独立开发者会下意识对号入座。
 - Interaction path: 可保存/转发——清单本身有复用价值。
 - Risk check: 没有吹产品功效，只讲使用方式，规避无源夸大。
 ```
@@ -36,7 +34,7 @@ This shows the full Single Post contract: ready-to-post copy first, then the `No
 Why it works:
 
 - Names a specific reader: independent developers.
-- Uses a tension pair: common use vs better use.
+- Contrasts the default habit with a better first move, without a "不是…而是…" construction (a stock AI tell, see anti-ai-polish.md).
 - Avoids unsupported product claims.
 - Creates save/repost value through a reusable checklist.
 
@@ -175,8 +173,8 @@ Last year it was:
 Now it is:
 "Can I trust this code enough to keep building on it?"
 
-The tools that win will not just generate more code.
-They will make the code easier to inspect, test, and change.
+The tools that win next make code easier to inspect, test, and change.
+Generating more of it is already cheap.
 ```
 
 Why it works:

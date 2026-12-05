@@ -10,7 +10,7 @@ def require(text: str, needle: str, source: str) -> None:
 
 
 skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-readme = (ROOT / "README.md").read_text(encoding="utf-8")
+readme = (ROOT / "README.en.md").read_text(encoding="utf-8")
 appeals_path = ROOT / "references" / "x-appeals.md"
 
 if not appeals_path.exists():
@@ -46,5 +46,5 @@ for needle in (
 ):
     require(appeals, needle, "references/x-appeals.md")
 
-require(readme, "X appeals", "README.md")
+require(readme, "X appeals", "README.en.md")
 print("Appeals contract is valid")

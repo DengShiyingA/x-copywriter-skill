@@ -54,7 +54,7 @@ General-purpose models never learned X's actual writing physics — their traini
 
 ## What makes it different
 
-- **Writes for the right action, not just "engagement."** Maps copy to the actions X actually rewards (reply, quote, profile-click-then-stay) and away from the ones it taxes (mute, block, report).
+- **Writes for the right action, not just "engagement."** Maps copy to the actions X actually rewards (private shares, replies, quotes, follows) and away from the ones it taxes (not-interested, mute, block, report).
 - **Hook tournament.** Drafts several hooks across distinct mechanisms, scores them on stop / stake / specificity / truth, and ships the strongest — never the first catchy-but-vague line.
 - **Critic gate.** Every draft passes a skeptical pre-delivery review (hook, one idea, proof, action fit, voice); weak dimensions are rewritten before you see the copy.
 - **Topic scoring and A/B variants.** For higher-stakes work, it scores topic candidates, tests two distinct angles, critiques both, and selects the stronger final.
@@ -132,7 +132,7 @@ Once installed, invoke it by asking for X/Twitter copy — drafting, rewriting, 
 
 ## On the algorithm references
 
-The algorithm notes are a *writer-facing interpretation* of public open-source material (e.g. `xai-org/x-algorithm`, the older `twitter/the-algorithm-ml` weights, and Community Notes ranking). They improve audience fit, first-line clarity, and negative-feedback avoidance. They are **not** a reach guarantee — production ranking is retuned and not fully published, so the skill treats signal *ordering* as durable guidance, never as deterministic outcomes.
+The algorithm notes are a *writer-facing interpretation* of public open-source material (e.g. `xai-org/x-algorithm`, which since August 2026 publishes production-synced weight params, and Community Notes ranking). They improve audience fit, first-line clarity, and negative-feedback avoidance. They are **not** a reach guarantee. Weights multiply each viewer's *predicted* probability of an action, not raw engagement counts, and they keep being retuned and experimented on, so the skill dates every weight it cites and never promises outcomes.
 
 ## License
 

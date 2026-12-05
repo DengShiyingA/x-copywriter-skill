@@ -21,7 +21,7 @@ Use this when the user asks whether their account, posts, or replies carry polic
 Rules:
 
 - Only assess content actually supplied or fetched; never infer risk from content you have not read.
-- State the audit's coverage before the verdict: how much history was checked, what could not be accessed, and whether the conclusion could be incomplete. Never imply a full account was reviewed when only a sample was.
+- State the audit's coverage before the verdict: how much history was checked, what could not be accessed, and whether the conclusion could be incomplete. Never imply a full account was reviewed when only a sample was. If the user can open Under the Hood, ask for what it shows. Platform-applied labels are stronger evidence than any inference from content.
 - Grade each flagged item on a confidence scale instead of a binary verdict: `confirmed violation` / `strong suspicion` / `possible risk` / `insufficient information` / `no violation found`.
 - If evidence is thin, output `insufficient information` — do not manufacture a violation to make the audit look thorough.
 - Cite the specific rule the item may conflict with; do not invent enforcement categories or penalty odds that are not in the platform's published policy.
@@ -63,6 +63,8 @@ Requested language:
 Form or length limit:
 Unknowns and contradictions:
 ```
+
+Where available, check X's **Under the Hood** tool (`x.com/i/jf/under_the_hood`, piloting since August 2026; availability varies). It shows aggregate visibility-limiting labels on the account and posts, whether a label was applied manually, and legal withholding by country. Labels read there count as `verified` platform facts. Match a label to the published `xai-org/x-algorithm` visibility-filtering code only to understand it, and never to argue the code "proves" a mistake.
 
 Use only verified facts in the appeal. A user belief may be framed explicitly as uncertainty, such as "I may have misunderstood the applicable rule." Do not turn a guess into a cause. Keep private identifiers out of diagnostic notes; retain them only where the submission itself requires them.
 
