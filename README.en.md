@@ -59,7 +59,7 @@ General-purpose models never learned X's actual writing physics — their traini
 - **Critic gate.** Every draft passes a skeptical pre-delivery review (hook, one idea, proof, action fit, voice); weak dimensions are rewritten before you see the copy.
 - **Topic scoring and A/B variants.** For higher-stakes work, it scores topic candidates, tests two distinct angles, critiques both, and selects the stronger final.
 - **Voice fingerprint.** Matches your real voice from samples instead of flattening everything into generic founder-speak.
-- **Anti-AI polish tuned for X.** Inverts long-form humanizer rules — keeps fragments and punchy one-liners, drops article-style scaffolding, and holds near-zero tolerance for AI tells in 280 characters.
+- **Anti-AI polish tuned for X.** Inverts long-form humanizer rules — keeps fragments and punchy one-liners, drops article-style scaffolding, and holds near-zero tolerance for AI tells in a short post. Length is counted by X's weighting (CJK and emoji count 2, links 23), so Chinese/Japanese/Korean posts aren't silently over the limit.
 - **Genuinely language-neutral.** Output matches the user's language by default. Chinese and English appear as worked examples of a universal method, not a privileged pair.
 - **Evidence discipline.** Never fabricates numbers, testimonials, logos, stories, or platform rules — and never fabricates a reason for an enforcement action either.
 - **X appeals with factual continuity.** Drafts account, post, feature, and monetization review requests in any requested language while checking prior submissions for contradictions and unsupported claims. Refuses circulating "appeal templates" that instruct fabricating an excuse or performing manufactured sincerity.

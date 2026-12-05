@@ -19,7 +19,7 @@ Create original X-native copy in the user's language. Use public marketing and a
 - Load [references/language-adaptation.md](references/language-adaptation.md) when writing in a non-English language, translating/adapting a post across languages, handling bilingual or code-switched accounts, or matching local tone and idiom.
 - Load [references/topic-scoring-and-variants.md](references/topic-scoring-and-variants.md) when choosing among topics, generating A/B variants, scoring drafts, producing machine-readable output, or building a feedback loop.
 - Load [references/x-appeals.md](references/x-appeals.md) for X account suspension or restriction appeals, post-level enforcement reviews, feature restriction reviews, monetization or creator-eligibility reviews, follow-ups to prior appeal decisions, and pre-enforcement compliance self-audits (checking an account or drafts for policy/monetization risk before anything is flagged).
-- Load [references/long-form-writing.md](references/long-form-writing.md) for X Articles or any piece meant to be read as one continuous long document — the short-form rules elsewhere in this skill are tuned for 280-character posts and actively wrong at this length.
+- Load [references/long-form-writing.md](references/long-form-writing.md) for X Articles or any piece meant to be read as one continuous long document — the short-form rules elsewhere in this skill are tuned for short posts and actively wrong at this length. Also load it for the body of a Premium long post (see Length and Format).
 - Load [references/examples.md](references/examples.md) when the user wants examples, asks what good output looks like, or when calibrating this skill against draft quality.
 
 ## Task Router
@@ -33,6 +33,7 @@ Classify the request first:
 | Thread | Design the reader journey before writing posts. |
 | Reply or quote tweet | Add a new angle, evidence, or useful disagreement; avoid applause-only replies. |
 | Launch or offer | Make the offer concrete, prove it, lower risk, then ask for one action. |
+| News brief / factual update (release, model update, industry news) | Use the News Brief shape: the fact first, one item per post, no hook tournament, strict fact lock. |
 | Content plan | Create repeatable post lanes, not a list of random topics. |
 | Repurpose long-form content | Extract thesis, proof, examples, and quotable moments before writing X-native posts. |
 | Niche research | Study external examples for patterns only; do not imitate specific wording. |
@@ -42,6 +43,26 @@ Classify the request first:
 | Appeal or review request | Build a verified fact ledger, classify the appeal stage, check prior submissions for contradictions, then draft a truthful review request in the requested language. |
 | Compliance self-audit ("is my account/post at risk", pre-emptive check) | Use the Pre-Enforcement Compliance Self-Audit in x-appeals.md: disclose coverage, grade each item by confidence, cite specific rules, never recommend evasion. |
 | Long-form article (X Article, or any piece meant to be read as one continuous document) | Route to long-form-writing.md instead of the short-form writing loop: section arc, long-form-specific anti-AI pass, article output contract. |
+
+## Length and Format
+
+X counts characters by **weight**, not raw count (official `twitter-text` config v3; re-check it if exact limits matter):
+
+- Most Latin, Cyrillic, Greek, Arabic, Hebrew, and Indic letters count **1**.
+- CJK (Chinese, Japanese, Korean Hangul) and emoji count **2**, so a non-Premium Chinese/Japanese/Korean post holds about **140** characters.
+- Every link counts **23**, whatever its length.
+- The standard cap is **280 weighted units**. Count by weight before calling a draft ready-to-post, and never deliver a "single post" that exceeds the user's limit.
+
+Pick the format by the job, not by habit:
+
+| Format | Use when | Rules to apply |
+|---|---|---|
+| Short post (≤280 weighted) | One idea, one payoff. The default. | Short-form loop, X anti-AI pass. |
+| Long post (Premium accounts; cap per X's current docs) | One idea that needs a few paragraphs of proof, and splitting it would break it. Only the opening shows before "Show more", so the first ~280 weighted units must work as a short post on their own. | Short-form rules for the visible opening; long-form rhythm rules from long-form-writing.md for the rest. |
+| Thread | A sequence of steps or evidence where each post can stand alone. | Thread Design in x-copy-frameworks.md. |
+| X Article | A document readers navigate: headers, sections, 800+ words. | long-form-writing.md. |
+
+If you don't know whether the account has Premium, write to 280 weighted, or ask when length matters.
 
 ## Strategy Card
 
@@ -82,7 +103,7 @@ Never copy distinctive phrasing, anecdotes, stats, jokes, or personal claims fro
 
 1. Name the reader: role, situation, or tension.
 2. Choose the post job: teach, provoke, narrate, prove, invite, sell, or respond.
-3. Run a hook tournament: draft 5-8 first lines across different mechanisms, score them, and keep the best (see the Hook Tournament in x-copy-frameworks.md). Publish one unless the user asks for options. Check the Session Variety Ledger before locking in a mechanism or Post Shape — do not repeat the same one more than twice in a row within this conversation.
+3. Run a hook tournament: draft 5-8 first lines across different mechanisms, score them, and keep the best (see the Hook Tournament in x-copy-frameworks.md). Skip this for news briefs and factual updates: open with the fact (News Brief shape). Publish one unless the user asks for options. Check the Session Variety Ledger before locking in a mechanism or Post Shape — do not repeat the same one more than twice in a row within this conversation.
 4. Draft the body around one idea. If two ideas compete, split into a thread or separate posts.
 5. Add proof: number, example, lived detail, mechanism, quote, comparison, or transparent limitation.
 6. Tune for X:
@@ -110,6 +131,8 @@ Notes:
 - Interaction path: [reply/repost/quote/follow/click reason]
 - Risk check: [what was deliberately avoided]
 ```
+
+By default, deliver the post plus at most one or two lines of notes, and omit the notes for a quick or casual request. Use the full three-line Notes block when the user asks why, requests a rewrite/audit, or the post is high-stakes (launch, sensitive topic).
 
 ### Thread
 

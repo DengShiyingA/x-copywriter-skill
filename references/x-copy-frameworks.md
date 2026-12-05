@@ -13,7 +13,7 @@ These frameworks are original operating patterns for X copy. They draw on genera
 - Hook Lab
 - Hook Tournament
 - Session Variety Ledger
-- Post Shapes
+- Post Shapes (incl. News Brief)
 - Thread Design
 - Replies and Quote Tweets
 - Offer Posts
@@ -166,7 +166,7 @@ It works only when [condition].
 
 ## Hook Tournament
 
-Do not ship the first hook. Generate several across different mechanisms, score them, and publish only the winner (offer alternates only if the user asked for options). This is the single habit that most separates strong copy skills from generate-and-stop ones.
+Do not ship the first hook. Generate several across different mechanisms, score them, and publish only the winner (offer alternates only if the user asked for options). **Exception:** News Briefs (Post Shape 7) and plain factual updates skip the tournament. Their opening is the fact itself. This is the single habit that most separates strong copy skills from generate-and-stop ones.
 
 1. Draft 5-8 first lines using different mechanisms from the Hook Lab — not 8 variations of one idea.
 2. Score each, 1-5, on four checks:
@@ -285,6 +285,26 @@ You get:
 
 [clear next action]
 ```
+
+### 7. News Brief
+
+Best for update, release, and model/industry-news accounts, where readers follow for fast, accurate facts.
+
+```text
+[The fact, with its number or name, in the first line]
+
+[One to three lines of what matters: what changed, for whom, the key figure]
+
+[Source or link, if any]
+```
+
+Rules:
+
+- Lead with the fact itself, not a tension hook. Readers of a news account want the update first, and dressing it up as marketing costs trust.
+- **Skip the Hook Tournament.** One accurate opening line is enough. Pick between two phrasings only if the first is unclear.
+- One item per post. A digest of several items is a thread, or a list post for an account that already uses that format.
+- Fact Lock applies with extra force: number, version, date, and source must match the original exactly. Never round up or add an adjective the source didn't support.
+- Opinion is optional and clearly separated ("My read: …"). Don't blend it into the fact line.
 
 ## Thread Design
 

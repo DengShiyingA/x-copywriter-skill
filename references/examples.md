@@ -29,7 +29,7 @@ Notes:
 - Risk check: 没有吹产品功效，只讲使用方式，规避无源夸大。
 ```
 
-This shows the full Single Post contract: ready-to-post copy first, then the `Notes` block (hook logic / interaction path / risk check).
+This shows the full Single Post contract: ready-to-post copy first, then the `Notes` block (hook logic / interaction path / risk check). The full block is shown for calibration. In everyday delivery, keep notes to one or two lines or omit them (see the Single Post contract in SKILL.md).
 
 Why it works:
 

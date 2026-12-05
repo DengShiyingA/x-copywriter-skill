@@ -45,7 +45,7 @@ Most humanizer tools are tuned for articles. Several of their "AI tells" are cor
 
 - **Keep fragments and one-line punches.** On X a sentence fragment or an abrupt opener is native voice, not a defect. Long-form tools that "fix" staccato rhythm will flatten good X copy.
 - **Drop the visual-structure category.** Headers, bold scaffolding, and decorative formatting are long-form slop signals; on X they barely apply, and an emoji is a voice choice, not automatically a tell.
-- **Residue tolerance is near zero.** In 280 characters, one stock connector or one "not X, but Y" reads as obviously AI. A tell that's forgivable in a 1,000-word piece is fatal in a post.
+- **Residue tolerance is near zero.** In a short post (280 weighted units, about 140 CJK characters), one stock connector or one "not X, but Y" reads as obviously AI. A tell that's forgivable in a 1,000-word piece is fatal in a post.
 - **Fact-lock matters more, not less.** With little surrounding context, a flipped number or polarity is more damaging and harder for the reader to recover.
 - **Kill meta-openers hard.** "Let's dive in", "在这个…的时代", throat-clearing windups — they waste scarce characters and signal a template. Start at the tension.
 
@@ -219,7 +219,7 @@ For Chinese-English X accounts (the same logic applies to any language pair):
 2. **Rewrite pass**: fix them with minimal changes.
 3. **Residue pass**: reread the result and remove any new generic phrasing introduced by the rewrite.
 
-For short X posts, return only the final copy unless the user asks for diagnosis. For audits or rewrites, include the top issues and why the rewrite is stronger.
+For short X posts, don't report the polish pass itself. Return the final copy, with the brief notes the Single Post contract in SKILL.md allows. Give diagnosis only if the user asks. For audits or rewrites, include the top issues and why the rewrite is stronger.
 
 ## Quick Score
 

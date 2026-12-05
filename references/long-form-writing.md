@@ -1,12 +1,13 @@
 # Long-Form Writing (X Articles)
 
-Use this when the request is a long-form piece meant to be read as one continuous document — an X Article, a long-form post repurposed for X's article format, or any writing that runs past a few short paragraphs. For everything under that length, use the short-form rules in [x-copy-frameworks.md](x-copy-frameworks.md) and [anti-ai-polish.md](anti-ai-polish.md) instead — they are tuned for 280-character posts and actively wrong for this format.
+Use this when the request is a long-form piece meant to be read as one continuous document — an X Article, a long-form post repurposed for X's article format, or any writing that runs past a few short paragraphs. For short posts, use the short-form rules in [x-copy-frameworks.md](x-copy-frameworks.md) and [anti-ai-polish.md](anti-ai-polish.md) instead. They are tuned for 280 weighted units and are actively wrong for this format.
 
 ## Scope
 
 Handle:
 
 - X Articles (long-form posts published through X's article feature)
+- the body of a Premium **long post** in the timeline. It is a hybrid: the opening shows before "Show more" and is judged like a short post, so write it with the short-form rules. Apply this file's rhythm, transition, and ending rules to the rest. Skip headers unless the post is long enough that readers need navigation.
 - long-form pieces the user plans to publish elsewhere and link from X
 - the "write the long version first" step of repurposing, before atomizing it into short posts
 
@@ -71,4 +72,4 @@ Notes:
 
 ## Repurposing Into Short Form
 
-When a long-form piece needs to become short posts afterward (or vice versa — a short idea needs to become a long-form piece), use [x-copy-frameworks.md](x-copy-frameworks.md)'s "Repurposing Long-Form Content" extraction pass. Do not simply chop the long-form text into 280-character segments — that produces a thread that reads like an amputated article, not native short-form copy.
+When a long-form piece needs to become short posts afterward (or vice versa — a short idea needs to become a long-form piece), use [x-copy-frameworks.md](x-copy-frameworks.md)'s "Repurposing Long-Form Content" extraction pass. Do not simply chop the long-form text into 280-weighted-unit segments — that produces a thread that reads like an amputated article, not native short-form copy.
