@@ -166,7 +166,7 @@ It works only when [condition].
 
 ## Hook Tournament
 
-Do not ship the first hook. Generate several across different mechanisms, score them, and publish only the winner (offer alternates only if the user asked for options). **Exception:** News Briefs (Post Shape 7) and plain factual updates skip the tournament. Their opening is the fact itself. This is the single habit that most separates strong copy skills from generate-and-stop ones.
+Do not ship the first hook. Generate several across different mechanisms, score them, and publish only the winner (offer alternates only if the user asked for options). This tournament is the single habit that most separates strong copy skills from generate-and-stop ones. **Exception:** News Briefs (Post Shape 7) and plain factual updates skip the tournament. Their opening is the fact itself.
 
 1. Draft 5-8 first lines using different mechanisms from the Hook Lab — not 8 variations of one idea.
 2. Score each, 1-5, on four checks:

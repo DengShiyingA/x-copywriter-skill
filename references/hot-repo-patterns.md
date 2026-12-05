@@ -6,7 +6,7 @@ Use this reference when the user asks to learn from popular open-source projects
 
 ## Hot Project Clusters (writing & workflow)
 
-Star counts and rankings change fast; treat every repo as directional and re-check GitHub if exact ranking matters. The point is the *pattern*, not the specific project.
+The cluster examples below are a **June 2026 snapshot** and have not been re-swept since. Star counts, rankings, and maintenance status change, and repos get renamed, archived, or taken down. Re-check any specific repo on GitHub before citing it. The point is the *pattern*, not the specific project.
 
 | Cluster | Example repos | The pattern worth borrowing |
 |---|---|---|
@@ -23,7 +23,7 @@ Star counts and rankings change fast; treat every repo as directional and re-che
 | Modular social media skill packs | `blacktwist/social-media-skills`, `chencore/tweet-skills` | Split into context, topic research, hook writing, post writing, polish, calendar, and performance analysis. |
 | Long-form repurposing | `megastep/codex-skills/blog-repurpose` and similar | Decompose source into thesis, proof, examples, and platform-specific atoms before writing X-native posts. |
 
-> Tooling-heavy clusters (official algorithm code, scrapers, alternative front ends, MCP servers, automation frameworks) live in [x-open-source-ecosystem.md](x-open-source-ecosystem.md). Findings here are from a June 2026 sweep; the landscape churns, so re-verify before citing any single repo.
+> Tooling-heavy clusters (official algorithm code, scrapers, alternative front ends, MCP servers, automation frameworks) live in [x-open-source-ecosystem.md](x-open-source-ecosystem.md). The repo examples here are from the June 2026 snapshot noted above. Re-verify any single repo before citing it.
 
 ## Patterns to Bring Into X Copywriting
 
